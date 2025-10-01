@@ -10,26 +10,26 @@ importers:
     dependencies:
       '@typegpu/sdf':
         specifier: ^0.7.0
-        version: 0.7.0(typegpu@0.7.1)
+        version: 0.7.0(typegpu@https://pkg.pr.new/software-mansion/TypeGPU/typegpu@7320da746159cbb45eede15be0188cd2a3a3af6d)
     devDependencies:
       '@webgpu/types':
         specifier: ^0.1.65
         version: 0.1.65
       typegpu:
-        specifier: ^0.7.1
-        version: 0.7.1
+        specifier: https://pkg.pr.new/software-mansion/TypeGPU/typegpu@7320da746159cbb45eede15be0188cd2a3a3af6d
+        version: https://pkg.pr.new/software-mansion/TypeGPU/typegpu@7320da746159cbb45eede15be0188cd2a3a3af6d
       typescript:
         specifier: ~5.8.3
         version: 5.8.3
       unplugin-typegpu:
         specifier: ^0.2.2
-        version: 0.2.2(typegpu@0.7.1)
+        version: 0.2.2(typegpu@https://pkg.pr.new/software-mansion/TypeGPU/typegpu@7320da746159cbb45eede15be0188cd2a3a3af6d)
       vite:
         specifier: ^7.1.7
         version: 7.1.7
       wayfare:
-        specifier: ^0.2.0
-        version: 0.2.0(koota@0.5.1)(typegpu@0.7.1)(wgpu-matrix@3.4.0)
+        specifier: ^0.3.0-alpha.0
+        version: 0.3.0-alpha.0(koota@0.5.1)(typegpu@https://pkg.pr.new/software-mansion/TypeGPU/typegpu@7320da746159cbb45eede15be0188cd2a3a3af6d)(wgpu-matrix@3.4.0)
 
 packages:
 
@@ -379,6 +379,7 @@ packages:
 
   '@typegpu/sdf@0.7.0':
     resolution: {integrity: sha512-k4bKl4BuDXTTdbz2ZZP46B6qOfuxiZvqxugbPxbnNSkrYTo0oGkFMojsR0VC9zCQbMpiFqLRST/EVvytvi1gRQ==}
+    version: 0.7.0
     peerDependencies:
       typegpu: ^0.7.0
 
@@ -503,8 +504,9 @@ packages:
   typed-binary@4.3.2:
     resolution: {integrity: sha512-HT3pIBM2njCZUmeczDaQUUErGiM6GXFCqMsHegE12HCoBtvHCkfR10JJni0TeGOTnLilTd6YFyj+YhflqQDrDQ==}
 
-  typegpu@0.7.1:
-    resolution: {integrity: sha512-PyP/ZRsX8lCX27fNzBE5TjwxC8Vj88RcLlCv4VXg5sVd6gBuiPZTJQoC5HR15hjTJoRAfayT/TXQ4phWOkA/aA==}
+  typegpu@https://pkg.pr.new/software-mansion/TypeGPU/typegpu@7320da746159cbb45eede15be0188cd2a3a3af6d:
+    resolution: {tarball: https://pkg.pr.new/software-mansion/TypeGPU/typegpu@7320da746159cbb45eede15be0188cd2a3a3af6d}
+    version: 0.8.0
     engines: {node: '>=12.20.0'}
 
   typescript@5.8.3:
@@ -514,6 +516,7 @@ packages:
 
   unplugin-typegpu@0.2.2:
     resolution: {integrity: sha512-5pbwv0cTMRMxRCQXEPAMUsUoAKMQsz2B4zlhpRRHNy3qtMk+rP3Uxe/5zZUtr2yAASCVO2iciblH5HqcUoijjQ==}
+    version: 0.2.2
     peerDependencies:
       typegpu: ^0.7.0
 
@@ -561,8 +564,9 @@ packages:
       yaml:
         optional: true
 
-  wayfare@0.2.0:
-    resolution: {integrity: sha512-BIT8sVOnc3S0c4M7DQ3PrwVcn5bislKrVsS9umQ4AY5D/L3EVk4M7BKt78eaaajgz1oUPZEyF4xCzgJ+vmsw8A==}
+  wayfare@0.3.0-alpha.0:
+    resolution: {integrity: sha512-AfqSUvYxg4rW7fUPP1SoowFqBiVRxzdlP9GE0ujI+7NUaCpo5oskQjO02dA/kDqL99jxeaYeWgOU/Ppwk6QrdQ==}
+    version: 0.3.0-alpha.0
     peerDependencies:
       koota: ^0.5.0
       typegpu: ^0.7.0
@@ -819,9 +823,9 @@ snapshots:
   '@rollup/rollup-win32-x64-msvc@4.52.3':
     optional: true
 
-  '@typegpu/sdf@0.7.0(typegpu@0.7.1)':
+  '@typegpu/sdf@0.7.0(typegpu@https://pkg.pr.new/software-mansion/TypeGPU/typegpu@7320da746159cbb45eede15be0188cd2a3a3af6d)':
     dependencies:
-      typegpu: 0.7.1
+      typegpu: https://pkg.pr.new/software-mansion/TypeGPU/typegpu@7320da746159cbb45eede15be0188cd2a3a3af6d
 
   '@types/estree@1.0.8': {}
 
@@ -957,14 +961,14 @@ snapshots:
 
   typed-binary@4.3.2: {}
 
-  typegpu@0.7.1:
+  typegpu@https://pkg.pr.new/software-mansion/TypeGPU/typegpu@7320da746159cbb45eede15be0188cd2a3a3af6d:
     dependencies:
       tinyest: 0.1.1
       typed-binary: 4.3.2
 
   typescript@5.8.3: {}
 
-  unplugin-typegpu@0.2.2(typegpu@0.7.1):
+  unplugin-typegpu@0.2.2(typegpu@https://pkg.pr.new/software-mansion/TypeGPU/typegpu@7320da746159cbb45eede15be0188cd2a3a3af6d):
     dependencies:
       '@babel/standalone': 7.28.4
       defu: 6.1.4
@@ -974,7 +978,7 @@ snapshots:
       picomatch: 4.0.3
       tinyest: 0.1.1
       tinyest-for-wgsl: 0.1.2
-      typegpu: 0.7.1
+      typegpu: https://pkg.pr.new/software-mansion/TypeGPU/typegpu@7320da746159cbb45eede15be0188cd2a3a3af6d
       unplugin: 2.3.10
 
   unplugin@2.3.10:
@@ -995,14 +999,14 @@ snapshots:
     optionalDependencies:
       fsevents: 2.3.3
 
-  wayfare@0.2.0(koota@0.5.1)(typegpu@0.7.1)(wgpu-matrix@3.4.0):
+  wayfare@0.3.0-alpha.0(koota@0.5.1)(typegpu@https://pkg.pr.new/software-mansion/TypeGPU/typegpu@7320da746159cbb45eede15be0188cd2a3a3af6d)(wgpu-matrix@3.4.0):
     dependencies:
       '@loaders.gl/core': 4.3.4
       '@loaders.gl/gltf': 4.3.4(@loaders.gl/core@4.3.4)
       '@loaders.gl/obj': 4.3.4(@loaders.gl/core@4.3.4)
       '@loaders.gl/schema': 4.3.4(@loaders.gl/core@4.3.4)
       koota: 0.5.1
-      typegpu: 0.7.1
+      typegpu: https://pkg.pr.new/software-mansion/TypeGPU/typegpu@7320da746159cbb45eede15be0188cd2a3a3af6d
       wgpu-matrix: 3.4.0
 
   webpack-virtual-modules@0.6.2: {}
