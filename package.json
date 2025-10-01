@@ -20,5 +20,8 @@
     "wayfare": "^0.2.0"
   },
   "license": "MIT",
-  "packageManager": "pnpm@10.17.1"
+  "packageManager": "pnpm@10.17.1",
+  "dependencies": {
+    "@typegpu/sdf": "^0.7.0"
+  }
 }

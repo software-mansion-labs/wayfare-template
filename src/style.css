@@ -4,8 +4,9 @@ body {
     padding: 0;
     height: 100%;
     width: 100%;
-    overflow: hidden; /* optional: hides scrollbars */
+    overflow: hidden;
 }
+
 canvas {
     display: block;
     width: 100vw;
