@@ -1,0 +1,8 @@
+catalogs:
+  runtime:
+    "wgpu-matrix": ^3.4.0
+  build:
+    tsdown: ...
+  types:
+    typescript: ^5.8.2
+    "@webgpu/types": ^0.1.65
