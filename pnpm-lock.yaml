@@ -11,6 +11,9 @@ importers:
       '@typegpu/sdf':
         specifier: ^0.7.0
         version: 0.7.0(typegpu@0.7.1)
+      add:
+        specifier: ^2.0.6
+        version: 2.0.6
     devDependencies:
       '@webgpu/types':
         specifier: ^0.1.65
@@ -395,6 +398,9 @@ packages:
     resolution: {integrity: sha512-NZyJarBfL7nWwIq+FDL6Zp/yHEhePMNnnJ0y3qfieCrmNvYct8uvtiV41UvlSe6apAfk0fY1FbWx+NwfmpvtTg==}
     engines: {node: '>=0.4.0'}
     hasBin: true
+
+  add@2.0.6:
+    resolution: {integrity: sha512-j5QzrmsokwWWp6kUcJQySpbG+xfOBqqKnup3OIk1pz+kB/80SLorZ9V8zHFLO92Lcd+hbvq8bT+zOGoPkmBV0Q==}
 
   argparse@1.0.10:
     resolution: {integrity: sha512-o5Roy6tNG4SL/FOkCAN6RzjiakZS25RLYFrcMttJqbdd8BWrnA+fGz57iN5Pb06pvBGvl5gQ0B48dJlslXvoTg==}
@@ -830,6 +836,8 @@ snapshots:
   '@webgpu/types@0.1.65': {}
 
   acorn@8.15.0: {}
+
+  add@2.0.6: {}
 
   argparse@1.0.10:
     dependencies:

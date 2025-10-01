@@ -7,9 +7,11 @@
     "dev": "vite",
     "build": "tsc && vite build",
     "preview": "vite preview",
-    "download:mac": "mkdir -p bin && cd bin && curl -L -o nwjs-sdk-osx.zip https://dl.nwjs.io/v0.104.0/nwjs-sdk-v0.104.0-osx-arm64.zip && unzip nwjs-sdk-osx.zip && mv nwjs-sdk-v0.104.0-osx-arm64 nwjs-sdk-osx",
-    "download:win": "mkdir -p bin && cd bin && curl -L -o nwjs-sdk-win.zip https://dl.nwjs.io/v0.104.0/nwjs-sdk-v0.104.0-win-x64.zip && unzip nwjs-sdk-win.zip && mv nwjs-sdk-v0.104.0-win-x64 nwjs-sdk-win",
-    "run:mac": "pnpm run build && cp package-nwjs-template.json dist/package.json && bin/nwjs-sdk-osx/nwjs.app/Contents/MacOS/nwjs dist"
+    "download:mac": "chmod +x scripts/download.sh && ./scripts/download.sh https://dl.nwjs.io/v0.104.0/nwjs-sdk-v0.104.0-osx-arm64.zip nwjs-sdk-osx",
+    "run:mac": "pnpm download:mac && pnpm build && cp package-nwjs-template.json dist/package.json && bin/nwjs-sdk-osx/nwjs.app/Contents/MacOS/nwjs dist",
+    "download:win": "chmod +x scripts/download.sh && ./scripts/download.sh https://dl.nwjs.io/v0.104.0/nwjs-v0.104.0-win-x64.zip nwjs-win",
+    "build:win": "chmod +x scripts/bundle.sh && ./scripts/bundle.sh",
+    "clean": "rm -rf dist bin build"
   },
   "devDependencies": {
     "@webgpu/types": "^0.1.65",
@@ -22,6 +24,7 @@
   "license": "MIT",
   "packageManager": "pnpm@10.17.1",
   "dependencies": {
-    "@typegpu/sdf": "^0.7.0"
+    "@typegpu/sdf": "^0.7.0",
+    "add": "^2.0.6"
   }
 }
