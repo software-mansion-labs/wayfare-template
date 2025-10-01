@@ -1,13 +1,24 @@
 {
   "name": "wayfare-game-template",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "download:mac": "mkdir -p bin && cd bin && curl -L -o nwjs-sdk-osx.zip https://dl.nwjs.io/v0.104.0/nwjs-sdk-v0.104.0-osx-arm64.zip && unzip nwjs-sdk-osx.zip && mv nwjs-sdk-v0.104.0-osx-arm64 nwjs-sdk-osx",
+    "download:win": "mkdir -p bin && cd bin && curl -L -o nwjs-sdk-win.zip https://dl.nwjs.io/v0.104.0/nwjs-sdk-v0.104.0-win-x64.zip && unzip nwjs-sdk-win.zip && mv nwjs-sdk-v0.104.0-win-x64 nwjs-sdk-win",
+    "run:mac": "pnpm run build && cp package-nwjs-template.json dist/package.json && bin/nwjs-sdk-osx/nwjs.app/Contents/MacOS/nwjs dist"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "devDependencies": {
+    "@webgpu/types": "^0.1.65",
+    "typegpu": "^0.7.1",
+    "typescript": "~5.8.3",
+    "unplugin-typegpu": "^0.2.2",
+    "vite": "^7.1.7",
+    "wayfare": "^0.2.0"
+  },
+  "license": "MIT",
   "packageManager": "pnpm@10.17.1"
 }
