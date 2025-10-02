@@ -26,5 +26,8 @@ On Windows you unzip the bundle and look for `nw.exe`.
   - copy necessary files to nwjs
   - zip the final package
 - [ ] Add a default app icon
+  - on Windows it's really hard
 - [ ] Sign the bundle with a certificate
+  - cannot be done without paying
 - [ ] extract link to executable in zip
+  - additionally we need to run `cd` so that the executable can find the libraries
